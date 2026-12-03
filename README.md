@@ -1,20 +1,19 @@
+<h1 align="center">Nikolaj Hindsbo</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:FF006E,50:8338EC,100:3A86FF&height=220&section=header&text=Nikolaj%20Hindsbo&fontSize=66&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%40%20Armada%20AI%20%C2%B7%20Seattle&descSize=20&descAlignY=70" />
+  AI Engineer at
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/armada-mark-dark.svg">
+    <img src="assets/armada-mark-light.svg" height="14" alt="Armada logo">
+  </picture>
+  <b>Armada</b>, Seattle
 </p>
 
 <p align="center">
-  <a href="https://nhindsbo.com/">
-    <img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/nikolaj-hindsbo">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://scholar.google.com/citations?user=UePF-ggAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
-  </a>
-  <a href="https://huggingface.co/HindsboNikolaj">
-    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  </a>
+  <a href="https://nhindsbo.com/">Website</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/nikolaj-hindsbo">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://scholar.google.com/citations?user=UePF-ggAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
+  <a href="https://huggingface.co/HindsboNikolaj">Hugging Face</a>
 </p>
 
 ---
@@ -28,6 +27,8 @@ Engineering Mechanics at UW–Madison (BS 2023). AI Engineering at Carnegie Mell
 ---
 
 ## Recent
+
+**[Two-token pointing](https://github.com/HindsboNikolaj/two-token-pointing)** — Low-cost post-training that teaches a general VLM to write each point as two tokens, while keeping its other skills intact. [Paper (PDF)](https://github.com/HindsboNikolaj/two-token-pointing/blob/submitted/paper/two-token-pointing-final-arxiv-release.pdf)
 
 **[SCOPE](https://github.com/HindsboNikolaj/SCOPE)** — Sim-to-real benchmark for language-driven PTZ camera agents. Published at HRI '26. [DOI](https://doi.org/10.1145/3757279.3785641)
 
